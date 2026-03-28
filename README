@@ -1,3 +1,5 @@
+NOTE: This project is archived and no longer maintained. See ARCHIVED.md for details.
+
 This is the minihost example from Steinberg VSTSDK-2.4, with added support for building on Linux
 
 I'm not completely sure about the License here, if Steinberg will disapprove of this or it's ok to publish modified example code
